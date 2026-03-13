@@ -1,6 +1,6 @@
 # go-ical
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/emersion/go-ical.svg)](https://pkg.go.dev/github.com/emersion/go-ical)
+[![Go Reference](https://pkg.go.dev/badge/github.com/nobleach/go-ical.svg)](https://pkg.go.dev/github.com/nobleach/go-ical)
 
 An [iCalendar] library for Go supporting both [RFC 5545] calendar events and [RFC 7953] availability.
 
